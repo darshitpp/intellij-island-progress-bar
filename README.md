@@ -79,7 +79,7 @@ When reporting a problem, include those lines.
 
 ## Support
 
-If the plugin is useful to you, you can [tip me on Ko-fi](https://ko-fi.com/darshitpp).
+Enjoying the plugin? You can [tip me on Ko-fi](https://ko-fi.com/darshitpp).
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darshitpp)
 
