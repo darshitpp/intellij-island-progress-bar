@@ -5,6 +5,7 @@
 [![Install](https://img.shields.io/badge/Install-JetBrains%20Marketplace-000?logo=jetbrains)](https://plugins.jetbrains.com/plugin/36181-island-progress-bar)
 [![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/36181-island-progress-bar?label=Marketplace)](https://plugins.jetbrains.com/plugin/36181-island-progress-bar)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/36181-island-progress-bar)](https://plugins.jetbrains.com/plugin/36181-island-progress-bar)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/darshitpp)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dark.gif">
@@ -75,5 +76,9 @@ If something fails, the plugin switches itself off until the IDE restarts and gi
 2. Search for `Island Progress Bar`. The line "disabled for this session" has the cause and a stack trace; "started" or "not supported here" show whether the plugin is active.
 
 When reporting a problem, include those lines.
+
+## Support
+
+If the plugin is useful to you, you can [tip me on Ko-fi](https://ko-fi.com/darshitpp).
 
 [Apache License 2.0](LICENSE)

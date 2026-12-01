@@ -8,9 +8,11 @@
     <p>On a screen with a camera notch, the Menu bar style is shown as Floating, so it is never hidden behind the notch.</p>
     <p>The plugin cancels tasks, and reads the status bar's task list, through internal IntelliJ Platform APIs. If a newer IDE changes them, the plugin switches itself off for the session and gives the IDE's own progress bar back.</p>
     <p><b>Requirements:</b> macOS on Apple silicon only. On other systems the plugin does nothing.</p>
+    <p>Enjoying it? <a href="https://ko-fi.com/darshitpp">Buy me a coffee on Ko-fi</a>.</p>
     ]]></description>
     <change-notes><![CDATA[
     <ul>
+      <li>0.1.2: added a Ko-fi support link to the description.</li>
       <li>0.1.1: first release. Floating progress pill, task dropdown, Cancel / Hide, theme-aware colours, optional hiding of the IDE's inline progress bar. Uses no internal IntelliJ Platform API that the Marketplace verifier flags.</li>
     </ul>
     ]]></change-notes>
