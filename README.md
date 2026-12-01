@@ -81,4 +81,6 @@ When reporting a problem, include those lines.
 
 If the plugin is useful to you, you can [tip me on Ko-fi](https://ko-fi.com/darshitpp).
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darshitpp)
+
 [Apache License 2.0](LICENSE)
